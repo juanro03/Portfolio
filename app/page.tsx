@@ -20,23 +20,24 @@ const DEVICON = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons";
 
 const personalInfo = {
   name: "Juan Pedro Roldán",
-  role: "Ingeniería en Sistemas de Información (UTN)\nFull Stack Developer.",
-  about: "Estudiante avanzado de Ingeniería en Sistemas de Información, a falta de dos materias para graduarme, orientado al desarrollo de software y análisis de datos. Desarrollé plataformas web con Django, Typescript, Next.js, React y PostgreSQL, trabajando con metodologías ágiles. En el área de datos, construí en Python un pipeline de Machine Learning (limpieza, análisis exploratorio, modelado y validación) para predecir el score crediticio de clientes bancarios, sobre 100.000 registros, y un sistema de comprensión visual de escenas que combina modelos de visión y LLMs. Busco una posición en desarrollo de software, análisis o ciencia de datos, donde aplicar mi base en programación y bases de datos.",
+  role: "Desarrollador de Software Full Stack\nIngeniero en Sistemas de Información (UTN)",
+  about: "Desarrollador de Software, egresado de Ingeniería en Sistemas de Información. Me apasiona la programación y la resolución de problemas complejos mediante soluciones tecnológicas. Tengo experiencia en desarrollo web, ciencia de datos y administración de redes. Busco oportunidades para aplicar mis conocimientos y seguir creciendo profesionalmente.",
   github: "https://github.com/juanro03",
   linkedin: "https://www.linkedin.com/in/juan-pedro-roldan/",
   email: "roldanjuan2003@gmail.com",
-  location: "· Argentina ·",
+  cv: "https://drive.google.com/file/d/1OWcVnrIOZAfG_LwIHN-g_FxVovI_Rh_W/view?usp=sharing",
+  location: "Córdoba, Argentina.",
   avatar: "/perfil.jpg"
 };
 
 const skills = [
+  { name: "Python", icon: `${DEVICON}/python/python-original.svg` },
+  { name: "Django", icon: `${DEVICON}/django/django-plain.svg` },
   { name: "TypeScript", icon: `${DEVICON}/typescript/typescript-original.svg` },
   { name: "React", icon: `${DEVICON}/react/react-original.svg` },
   { name: "Next.js", icon: `${DEVICON}/nextjs/nextjs-original.svg` },
-  { name: "Django", icon: `${DEVICON}/django/django-plain.svg` },
   { name: "Java", icon: `${DEVICON}/java/java-original.svg` },
   { name: "Spring", icon: `${DEVICON}/spring/spring-original.svg` },
-  { name: "Python", icon: `${DEVICON}/python/python-original.svg` },
   { name: "Pandas", icon: `${DEVICON}/pandas/pandas-original.svg` },
   { name: "PostgreSQL", icon: `${DEVICON}/postgresql/postgresql-original.svg` },
   { name: "MongoDB", icon: `${DEVICON}/mongodb/mongodb-original.svg` },
