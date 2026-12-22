@@ -21,8 +21,7 @@ const DEVICON = "https://cdn.jsdelivr.net/gh/devicons/devicon/icons";
 const personalInfo = {
   name: "Juan Pedro Roldán",
   role: "Desarrollador de Software Full Stack\nIngeniero en Sistemas de Información (UTN)",
-  about: "Desarrollador de Software, egresado de Ingeniería en Sistemas de Información. Me apasiona la programación y la resolución de problemas complejos mediante soluciones tecnológicas. Tengo experiencia en desarrollo web, ciencia de datos y administración de redes. Busco oportunidades para aplicar mis conocimientos y seguir creciendo profesionalmente.",
-  github: "https://github.com/juanro03",
+  about: "Soy desarrollador Full Stack, egresado de Ingeniería en Sistemas de Información (UTN). Trabajo sobre todo con Python Django, Java Spring Boot, Next.js, TypeScript, React.\n\nDesarrollé PampaGol, un sitio que reúne resultados, posiciones y goleadores del fútbol de La Pampa, y en equipo Terrax, una plataforma de gestión para una pyme de drones agrícolas. También participé en trabajos de ciencia de datos e inteligencia artificial.\n\nAntes administré durante un año y medio la red de un grupo hospitalario. Hoy busco sumarme a un equipo de desarrollo, de forma remota o con cambio de residencia.", github: "https://github.com/juanro03",
   linkedin: "https://www.linkedin.com/in/juan-pedro-roldan/",
   email: "roldanjuan2003@gmail.com",
   cv: "https://drive.google.com/file/d/1OWcVnrIOZAfG_LwIHN-g_FxVovI_Rh_W/view?usp=sharing",
