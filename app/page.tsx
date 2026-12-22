@@ -166,7 +166,7 @@ const education = [
   {
     degree: "Ingeniería en Sistemas de Información",
     institution: "Universidad Tecnológica Nacional (UTN FRC)",
-    date: "Mar. 2021 - Dic. 2026 (egreso previsto)",
+    date: "Mar. 2021 - Dic. 2026",
     description: "Promedio: 8,23.\n\nMaterias destacadas: Diseño de Sistemas, Algoritmos, Patrones de Diseño, Arquitectura de Software, Bases de Datos, Redes y Seguridad Informática, Desarrollo Web, Inteligencia Artificial, Ciencia de Datos."
   },
   {
@@ -339,6 +339,10 @@ export default function Portfolio() {
               <a href={`mailto:${personalInfo.email}`} className={`flex items-center gap-1.5 transition-colors font-mono text-xs ${darkMode ? "text-neutral-400 hover:text-white" : "text-neutral-600 hover:text-black"}`}>
                 <Mail size={15} />
                 <span>{personalInfo.email}</span>
+              </a>
+              <a href={personalInfo.cv} target="_blank" rel="noreferrer" className={`flex items-center gap-1.5 transition-colors font-mono text-xs ${darkMode ? "text-neutral-400 hover:text-white" : "text-neutral-600 hover:text-black"}`}>
+                <FileText size={15} />
+                <span>Curriculum Vitae</span>
               </a>
             </div>
           </div>
